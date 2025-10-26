@@ -1,0 +1,24 @@
+leaders:
+  - name: Roberto Salgado
+    email: roberto.salgado@owasp.org
+    github: lightos
+  - name: Christophe David
+    email: christophe.david@owasp.org
+location:
+  country: Canada
+  country_code: CA
+  region: British Columbia
+  city: Victoria
+  latitude: 48.4283182
+  longitude: -123.364953
+meetup_group: OWASP-Victoria-Chapter
+name: OWASP Victoria
+repositories:
+  - name: www-chapter-victoria
+    url: https://github.com/OWASP/www-chapter-victoria
+    description: OWASP Foundation Web Repository
+tags:
+  - example-tag
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-victoria
